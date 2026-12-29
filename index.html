@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gita Vaani — Personal Bhagavad Gita Guidance & Voice Companion</title>
-  <meta name="description" content="Ask a daily life problem by voice or text and receive grounded Bhagavad Gita shlokas, simple metaphors, actionable decrees, and spoken voiceover." />
+  <title>Gita Vaani — Personal Bhagavad Gita Guidance &amp; Voice Companion</title>
+  <meta name="description" content="Ask a daily life problem by voice or text in Telugu or English. Browse categorized Bhagavad Gita guidance with shlokas, simple metaphors, actionable decrees, and South Indian voiceover." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Telugu:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -22,11 +22,10 @@
       --focus-ring: #f7c96b;
       --danger: #e06c65;
       --radius: 16px;
-      --max-w: 920px;
+      --max-w: 980px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
     html { scroll-behavior: smooth; }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -35,8 +34,8 @@
 
     body {
       background:
-        radial-gradient(circle at 20% 0%, rgba(229, 169, 60, 0.10), transparent 45%),
-        radial-gradient(circle at 85% 15%, rgba(168, 108, 45, 0.08), transparent 40%),
+        radial-gradient(circle at 18% 0%, rgba(229, 169, 60, 0.11), transparent 45%),
+        radial-gradient(circle at 86% 12%, rgba(168, 108, 45, 0.08), transparent 40%),
         var(--bg-canvas);
       color: var(--text-primary);
       font-family: 'Inter', 'Noto Sans Telugu', system-ui, -apple-system, sans-serif;
@@ -75,14 +74,10 @@
       border-bottom: 1px solid var(--border-subtle);
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-    }
+    .brand { display: flex; align-items: center; gap: 0.7rem; }
     .brand-mark {
-      width: 36px;
-      height: 36px;
+      width: 38px;
+      height: 38px;
       border-radius: 10px;
       background: rgba(229, 169, 60, 0.14);
       border: 1px solid rgba(229, 169, 60, 0.45);
@@ -91,34 +86,25 @@
       color: var(--accent);
       font-weight: 700;
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.25rem;
+      font-size: 1.3rem;
     }
     .brand h1 {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.65rem;
+      font-size: 1.7rem;
       font-weight: 700;
-      letter-spacing: 0.01em;
       color: var(--text-primary);
+      line-height: 1.1;
     }
-    .brand p {
-      font-size: 0.78rem;
-      color: var(--text-secondary);
-      line-height: 1.2;
-    }
+    .brand p { font-size: 0.78rem; color: var(--text-secondary); }
 
-    .nav-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      align-items: center;
-    }
+    .nav-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
 
     button, .file-btn {
       font-family: inherit;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 500;
       min-height: 44px;
-      padding: 0 1rem;
+      padding: 0 0.95rem;
       border-radius: 10px;
       border: 1px solid var(--border-subtle);
       background: var(--bg-elevated);
@@ -127,12 +113,12 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.45rem;
-      transition: background 0.18s ease, border-color 0.18s ease, transform 0.12s ease;
+      gap: 0.4rem;
+      transition: background 0.18s ease, border-color 0.18s ease;
     }
     button:hover, .file-btn:hover {
       background: #2b2722;
-      border-color: rgba(229, 169, 60, 0.4);
+      border-color: rgba(229, 169, 60, 0.42);
     }
     button.primary {
       background: var(--accent);
@@ -140,6 +126,7 @@
       border-color: var(--accent);
       font-weight: 600;
       min-height: 48px;
+      padding: 0 1.25rem;
     }
     button.primary:hover { background: var(--accent-hover); }
     button.listening {
@@ -150,7 +137,7 @@
 
     main {
       max-width: var(--max-w);
-      margin: 2rem auto 0;
+      margin: 1.75rem auto 0;
       display: grid;
       gap: 1.5rem;
     }
@@ -165,35 +152,23 @@
 
     .hero-copy h2 {
       font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      font-size: clamp(1.75rem, 4vw, 2.45rem);
       line-height: 1.15;
-      margin-bottom: 0.5rem;
-      color: var(--text-primary);
+      margin-bottom: 0.45rem;
     }
-    .hero-copy p {
-      color: var(--text-secondary);
-      font-size: 1rem;
-      max-width: 65ch;
-    }
+    .hero-copy p { color: var(--text-secondary); font-size: 0.98rem; max-width: 68ch; }
 
-    .ask-form {
-      margin-top: 1.25rem;
-      display: grid;
-      gap: 0.85rem;
-    }
-    .ask-form label {
-      font-size: 0.9rem;
-      font-weight: 500;
-      color: var(--text-primary);
-    }
+    .ask-form { margin-top: 1.2rem; display: grid; gap: 0.85rem; }
+    .ask-form label { font-size: 0.9rem; font-weight: 500; }
+
     textarea {
       width: 100%;
-      min-height: 96px;
+      min-height: 92px;
       background: var(--bg-elevated);
       color: var(--text-primary);
       border: 1px solid var(--border-subtle);
       border-radius: 12px;
-      padding: 0.9rem 1rem;
+      padding: 0.85rem 1rem;
       font-family: inherit;
       font-size: 1rem;
       line-height: 1.5;
@@ -208,37 +183,73 @@
       align-items: center;
       justify-content: space-between;
     }
-    .controls-left {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      align-items: center;
-    }
+    .controls-left { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+
     select {
       min-height: 44px;
-      padding: 0 0.75rem;
+      padding: 0 0.7rem;
       border-radius: 10px;
       background: var(--bg-elevated);
       color: var(--text-primary);
       border: 1px solid var(--border-subtle);
       font-family: inherit;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
     }
 
-    .chips {
+    /* Category Filter Tabs */
+    .cat-bar {
       display: flex;
       flex-wrap: wrap;
       gap: 0.5rem;
-      margin-top: 0.5rem;
+      margin-top: 0.75rem;
     }
-    .chip {
-      min-height: 36px;
-      padding: 0 0.85rem;
+    .cat-btn {
+      min-height: 38px;
+      padding: 0 0.9rem;
       border-radius: 999px;
-      font-size: 0.82rem;
-      background: rgba(229, 169, 60, 0.08);
-      border: 1px solid rgba(229, 169, 60, 0.28);
-      color: #f3d79e;
+      font-size: 0.84rem;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+    }
+    .cat-btn[aria-pressed="true"] {
+      background: rgba(229, 169, 60, 0.16);
+      border-color: var(--accent);
+      color: #fce2aa;
+      font-weight: 600;
+    }
+
+    .browse-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 0.85rem;
+      margin-top: 1rem;
+    }
+    .browse-item {
+      text-align: left;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 0.9rem 1rem;
+      min-height: 82px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+    }
+    .browse-item:hover { border-color: var(--accent); }
+    .browse-meta {
+      font-size: 0.74rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 600;
+    }
+    .browse-title {
+      font-size: 0.88rem;
+      color: var(--text-primary);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
 
     .voice-bar {
@@ -248,39 +259,32 @@
       justify-content: space-between;
       gap: 0.75rem;
       padding-bottom: 1rem;
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.15rem;
       border-bottom: 1px solid var(--border-subtle);
     }
-    .status-badge {
-      font-size: 0.85rem;
-      color: var(--accent);
-      font-weight: 500;
-    }
+    .status-badge { font-size: 0.85rem; color: var(--accent); font-weight: 500; }
 
     .shloka-box {
       background: rgba(229, 169, 60, 0.07);
       border-left: 4px solid var(--accent);
       border-radius: 0 12px 12px 0;
       padding: 1rem 1.25rem;
-      margin: 1rem 0;
+      margin: 0.9rem 0;
     }
     .shloka-box .sanskrit {
       font-size: 1.12rem;
       font-weight: 600;
       color: #fce2aa;
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.4rem;
       white-space: pre-line;
     }
-    .shloka-box .meaning {
-      font-size: 0.96rem;
-      color: var(--text-primary);
-    }
+    .shloka-box .meaning { font-size: 0.96rem; color: var(--text-primary); }
 
     .answer-grid {
       display: grid;
-      gap: 1rem;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      margin-top: 1rem;
+      gap: 0.9rem;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      margin-top: 0.9rem;
     }
     .subcard {
       background: var(--bg-elevated);
@@ -289,16 +293,13 @@
       padding: 1rem 1.1rem;
     }
     .subcard h3 {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--accent);
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.35rem;
     }
-    .subcard p {
-      font-size: 0.96rem;
-      color: var(--text-primary);
-    }
+    .subcard p { font-size: 0.95rem; color: var(--text-primary); }
 
     .script-box {
       margin-top: 1rem;
@@ -308,11 +309,10 @@
       border-radius: 12px;
     }
     .script-box h3 {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--text-secondary);
-      margin-bottom: 0.35rem;
     }
 
     dialog {
@@ -324,18 +324,10 @@
       padding: 1.5rem;
       width: min(92vw, 480px);
     }
-    dialog::backdrop { background: rgba(0, 0, 0, 0.72); }
-    dialog h2 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.5rem;
-      margin-bottom: 0.75rem;
-    }
-    .field {
-      display: grid;
-      gap: 0.35rem;
-      margin-bottom: 1rem;
-    }
-    .field input[type="password"], .field input[type="text"] {
+    dialog::backdrop { background: rgba(0, 0, 0, 0.75); }
+    dialog h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; margin-bottom: 0.75rem; }
+    .field { display: grid; gap: 0.35rem; margin-bottom: 1rem; }
+    .field input {
       min-height: 44px;
       padding: 0 0.85rem;
       border-radius: 10px;
@@ -363,7 +355,7 @@
       <div class="brand-mark" aria-hidden="true">గీ</div>
       <div>
         <h1>Gita Vaani</h1>
-        <p id="kb-count">Loaded: 4 starter entries (import JSON for all 1,000)</p>
+        <p id="kb-count">Loaded: 12 categorized entries</p>
       </div>
     </div>
 
@@ -377,49 +369,50 @@
   </header>
 
   <main id="main-content">
+    <!-- Ask Section -->
     <section class="card hero-copy" aria-labelledby="ask-heading">
       <h2 id="ask-heading">Speak your problem. Hear the Gita's answer.</h2>
-      <p>Type or use your microphone in Telugu or English. Every answer cites a shloka, breaks down the root cause with a simple metaphor, gives one clear action, and speaks it aloud.</p>
+      <p>Type or speak in Telugu or English. Every answer cites a shloka, breaks down the root cause with a simple metaphor, gives one clear action, and speaks it aloud in a calm South Indian voice.</p>
 
       <form class="ask-form" id="ask-form">
         <label for="problem-input">What is on your mind right now?</label>
         <textarea
           id="problem-input"
           name="problem"
-          placeholder="Example: I am overthinking results and delaying my client work / ఫలితం గురించి ఆలోచించి పని వాయిదా వేస్తున్నాను..."
+          placeholder="Example: ఫలితం గురించి ఆలోచించి పని వాయిదా వేస్తున్నాను / I am overthinking results..."
           required
         ></textarea>
 
         <div class="controls-row">
           <div class="controls-left">
             <button type="button" id="mic-btn" aria-pressed="false">🎙️ Speak Problem</button>
-            <label for="lang-select" class="visually-hidden">Voice language</label>
-            <select id="lang-select" aria-label="Voice language">
+            <label for="lang-select" class="visually-hidden">Language</label>
+            <select id="lang-select" aria-label="Language">
               <option value="te-IN">Telugu (te-IN)</option>
               <option value="en-IN">English (en-IN)</option>
             </select>
-            <label for="auto-voice" style="display:inline-flex;align-items:center;gap:0.4rem;font-size:0.86rem;color:var(--text-secondary);">
+            <label for="voice-preset" class="visually-hidden">Voice persona</label>
+            <select id="voice-preset" aria-label="Voice persona">
+              <option value="Charon" selected>Male — Calm (Charon)</option>
+              <option value="Puck">Male — Warm (Puck)</option>
+              <option value="Kore">Female — Gentle (Kore)</option>
+              <option value="Aoede">Female — Soft (Aoede)</option>
+            </select>
+            <label for="auto-voice" style="display:inline-flex;align-items:center;gap:0.35rem;font-size:0.85rem;color:var(--text-secondary);">
               <input type="checkbox" id="auto-voice" checked /> Auto-Voiceover
             </label>
           </div>
-
           <button type="submit" class="primary" id="ask-btn">Get Guidance</button>
-        </div>
-
-        <div class="chips" role="group" aria-label="Quick problem prompts">
-          <button type="button" class="chip" data-q="I am overthinking results and fearing failure">Overthinking results</button>
-          <button type="button" class="chip" data-q="నాకు మనసు నిలకడగా ఉండటం లేదు, ఏకాగ్రత కుదరడం లేదు">Unstable mind (Telugu)</button>
-          <button type="button" class="chip" data-q="I feel angry when someone disrespects my work">Anger &amp; criticism</button>
-          <button type="button" class="chip" data-q="I am confused about my duty and next step">Confusion about duty</button>
         </div>
       </form>
     </section>
 
+    <!-- Result + Voiceover Section -->
     <section class="card" id="result-section" aria-live="polite" aria-labelledby="result-heading">
       <div class="voice-bar">
         <div>
-          <h2 id="result-heading" style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;">Today's Guidance</h2>
-          <p class="status-badge" id="status-text">Ready — ask a question or tap a quick prompt above.</p>
+          <h2 id="result-heading" style="font-family:'Cormorant Garamond',serif;font-size:1.55rem;">Today's Guidance</h2>
+          <p class="status-badge" id="status-text">Ready — pick a category below or ask your own problem.</p>
         </div>
 
         <div class="nav-actions">
@@ -465,15 +458,28 @@
         </div>
       </article>
     </section>
+
+    <!-- Categorized Library Section -->
+    <section class="card" aria-labelledby="library-heading">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.5rem;">
+        <h2 id="library-heading" style="font-family:'Cormorant Garamond',serif;font-size:1.55rem;">Browse by Life Category</h2>
+        <span class="hint" id="cat-summary"></span>
+      </div>
+
+      <div class="cat-bar" role="group" aria-label="Filter guidance by category" id="cat-bar"></div>
+      <div class="browse-grid" id="browse-grid"></div>
+    </section>
+
+    <audio id="tts-audio" style="display:none;"></audio>
   </main>
 
   <dialog id="settings-dialog" aria-labelledby="settings-title">
-    <h2 id="settings-title">API &amp; Voice Settings</h2>
+    <h2 id="settings-title">API &amp; South Indian Voice Settings</h2>
     <form method="dialog" id="settings-form">
       <div class="field">
-        <label for="api-key-input">Optional Free Gemini API Key</label>
+        <label for="api-key-input">Free Gemini API Key (Google AI Studio)</label>
         <input type="password" id="api-key-input" placeholder="AIza..." autocomplete="off" />
-        <p class="hint">Stored only in your browser (localStorage). Leave blank to search your local knowledge base offline with zero API calls.</p>
+        <p class="hint">Stored only in your browser (localStorage). Enables natural South Indian Telugu voiceover (Gemini TTS) + custom AI answers. Leave blank for offline mode.</p>
       </div>
       <div class="nav-actions" style="justify-content:flex-end;">
         <button type="button" id="close-settings">Cancel</button>
@@ -483,78 +489,201 @@
   </dialog>
 
   <script>
+    const CATEGORIES = [
+      { id: "all", label: "All Topics" },
+      { id: "work", label: "Work & Duty" },
+      { id: "mind", label: "Mind & Peace" },
+      { id: "anger", label: "Anger & Ego" },
+      { id: "fear", label: "Fear & Doubt" },
+      { id: "relationships", label: "Relationships" },
+      { id: "devotion", label: "Devotion & Purpose" }
+    ];
+
     const STARTER_KB = [
       {
-        id: "KQ_DEMO_01",
-        devotee_query_telugu: "ఫలితం గురించి ఆలోచించి నేను పని వాయిదా వేస్తున్నాను (Overthinking results, fear of failure)",
-        root_cause_diagnosis: "Attaching identity to the outcome triggers anxiety and paralysis before action even begins.",
-        gita_source: {
-          chapter: 2,
-          verse: 47,
-          sanskrit_sloka: "కర్మణ్యేవాధికారస్తే మా ఫలేషు కదాచన |\nమా కర్మఫలహేతుర్భూర్మా తే సంగోఽస్త్వకర్మణి ||",
-          transcription_telugu: "కర్మాచరణమునందే నీకధికారము కలదు, కానీ దాని ఫలితము పైన ఎన్నడును లేదు. అట్లని కర్మలను మానుటయందాసక్తుడవు కావలదు."
-        },
-        simple_5yo_metaphor: "Your job is to plant the seed and water it every day. You cannot force the mango tree to give fruit tonight.",
-        actionable_decree: "Pick the single next 20-minute task and finish it completely without checking metrics or outcomes today.",
-        short_video_dialogue: "Stuck overthinking results? Krishna says in 2.47: you own the action, never the fruit. Water the seed today—let the tree grow on its own."
+        id: "KQ_DEMO_01", category: "work",
+        devotee_query_telugu: "ఫలితం గురించి ఆలోచించి నేను పని వాయిదా వేస్తున్నాను (Overthinking results)",
+        root_cause_diagnosis: "Attaching identity to the outcome triggers anxiety and delays action before you start.",
+        gita_source: { chapter: 2, verse: 47, sanskrit_sloka: "కర్మణ్యేవాధికారస్తే మా ఫలేషు కదాచన |\nమా కర్మఫలహేతుర్భూర్మా తే సంగోఽస్త్వకర్మణి ||", transcription_telugu: "కర్మాచరణమునందే నీకధికారము కలదు, కానీ దాని ఫలితము పైన ఎన్నడును లేదు." },
+        simple_5yo_metaphor: "Your job is to plant the seed and water it today. You cannot force the mango tree to give fruit tonight.",
+        actionable_decree: "Finish one focused 20-minute task right now without checking outcomes or metrics.",
+        short_video_dialogue: "Stuck overthinking results? Gita 2.47 says: you own the action, never the fruit. Water the seed today."
       },
       {
-        id: "KQ_DEMO_02",
-        devotee_query_telugu: "నాకు మనసు నిలకడగా ఉండటం లేదు, ఏకాగ్రత కుదరడం లేదు (Unstable mind, distraction)",
-        root_cause_diagnosis: "An untrained mind drifts toward stimulation like a boat blown by wind, breaking focus.",
-        gita_source: {
-          chapter: 6,
-          verse: 35,
-          sanskrit_sloka: "అసంశయం మహాబాహో మనో దుర్నిగ్రహం చలమ్ |\nఅభ్యాసేన తు కౌంతేయ వైరాగ్యేణ చ గృహ్యతే ||",
-          transcription_telugu: "నిస్సందేహముగా మనస్సు చంచలమైనది, నిగ్రహించుటకు దుస్సాధ్యమైనది. అయినను దానిని అభ్యాస వైరాగ్యముల చేత నిగ్రహింపవచ్చును."
-        },
-        simple_5yo_metaphor: "Like a puppy running everywhere—you don't shout at it; you gently bring it back to the mat every single time.",
-        actionable_decree: "Work in one distraction-free 25-minute block. Each time your mind wanders, calmly note it and return to the page.",
-        short_video_dialogue: "Mind jumping everywhere? Arjuna had the exact same problem. Krishna's fix in 6.35: practice and gentle return. Bring the puppy back to the mat."
+        id: "KQ_DEMO_02", category: "work",
+        devotee_query_telugu: "ఇతరులతో పోల్చుకుని నా స్వధర్మాన్ని వదిలేస్తున్నాను (Comparison & career confusion)",
+        root_cause_diagnosis: "Comparing your path to someone else's creates doubt and weakens commitment to your strengths.",
+        gita_source: { chapter: 3, verse: 35, sanskrit_sloka: "శ్రేయాన్ స్వధర్మో విగుణః పరధర్మాత్ స్వనుష్ఠితాత్ |\nస్వధర్మే నిధనం శ్రేయః పరధర్మో భయావహః ||", transcription_telugu: "చక్కగా అనుష్ఠింపబడిన పరధర్మము కన్నా గుణము లేనిదైనను స్వధర్మమే మేలు." },
+        simple_5yo_metaphor: "A fish should never try to climb a tree like a monkey. Swim well in your own river.",
+        actionable_decree: "Pick one skill you already do naturally and ship one small deliverable with it this week.",
+        short_video_dialogue: "Confused about your career? Gita 3.35: your own imperfect path beats someone else's perfect copy."
       },
       {
-        id: "KQ_DEMO_03",
-        devotee_query_telugu: "ఎవరైనా నన్ను విమర్శించినప్పుడు కోపం వస్తోంది (Anger, disrespect, criticism)",
-        root_cause_diagnosis: "Desire for praise creates anger the moment reality disagrees, clouding judgment.",
-        gita_source: {
-          chapter: 2,
-          verse: 63,
-          sanskrit_sloka: "క్రోధాద్భవతి సమ్మోహః సమ్మోహాత్ స్మృతివిభ్రమః |\nస్మృతిభ్రంశాద్ బుద్ధినాశో బుద్ధినాశాత్ ప్రణశ్యతి ||",
-          transcription_telugu: "క్రోధము వలన అవివేకము కలుగును. అవివేకము వలన బుద్ధిని కోల్పోయి చివరకు అధోగతి చెందును."
-        },
-        simple_5yo_metaphor: "Holding onto anger is like stirring mud in a clear glass of water—wait quietly and the water clears itself.",
-        actionable_decree: "Pause for 60 seconds and take three slow breaths before replying to any critical message.",
-        short_video_dialogue: "One angry reply can undo weeks of work. Gita 2.63 warns: anger clouds memory, and cloudy memory ruins decisions. Wait for the mud to settle."
+        id: "KQ_DEMO_03", category: "mind",
+        devotee_query_telugu: "నాకు మనసు నిలకడగా ఉండటం లేదు, ఏకాగ్రత కుదరడం లేదు (Restless mind)",
+        root_cause_diagnosis: "An untrained mind chases constant stimulation like a boat blown by wind.",
+        gita_source: { chapter: 6, verse: 35, sanskrit_sloka: "అసంశయం మహాబాహో మనో దుర్నిగ్రహం చలమ్ |\nఅభ్యాసేన తు కౌంతేయ వైరాగ్యేణ చ గృహ్యతే ||", transcription_telugu: "మనస్సు చంచలమైనది, అయినను దానిని అభ్యాస వైరాగ్యముల చేత నిగ్రహింపవచ్చును." },
+        simple_5yo_metaphor: "Like a puppy running around—don't shout at it; gently bring it back to the mat every time.",
+        actionable_decree: "Work in one 25-minute block with notifications off. Gently return whenever your mind wanders.",
+        short_video_dialogue: "Mind jumping everywhere? Krishna's fix in 6.35: steady practice and gentle return."
       },
       {
-        id: "KQ_DEMO_04",
-        devotee_query_telugu: "నా కర్తవ్యం ఏమిటో అర్థం కావడం లేదు, గందరగోళంగా ఉంది (Confusion about duty and next step)",
-        root_cause_diagnosis: "Comparing your path to someone else's creates doubt and weakens commitment to your own strengths.",
-        gita_source: {
-          chapter: 3,
-          verse: 35,
-          sanskrit_sloka: "శ్రేయాన్ స్వధర్మో విగుణః పరధర్మాత్ స్వనుష్ఠితాత్ |\nస్వధర్మే నిధనం శ్రేయః పరధర్మో భయావహః ||",
-          transcription_telugu: "చక్కగా అనుష్ఠింపబడిన పరధర్మము కన్నా గుణము లేనిదైనను స్వధర్మమే మేలు."
-        },
-        simple_5yo_metaphor: "A fish shouldn't try to climb a tree like a monkey. Swim well in your own river.",
-        actionable_decree: "Write down one skill you already do naturally and commit to serving one person with it this week.",
-        short_video_dialogue: "Confused about your next step? Gita 3.35: your own imperfect path beats someone else's perfect copy. Swim in your own river."
+        id: "KQ_DEMO_04", category: "mind",
+        devotee_query_telugu: "సుఖదుఃఖాలలో సమభావంతో ఉండలేకపోతున్నాను (Emotional highs and lows)",
+        root_cause_diagnosis: "Forgetting that feelings and circumstances pass like seasons makes every dip feel permanent.",
+        gita_source: { chapter: 2, verse: 14, sanskrit_sloka: "మాత్రాస్పర్శాస్తు కౌంతేయ శీతోష్ణసుఖదుఃఖదాః |\nఆగమాపాయినోఽనిత్యాస్తాంస్తితిక్షస్వ భారత ||", transcription_telugu: "శీతోష్ణ సుఖదుఃఖములు తాత్కాలికమైనవి. అనిత్యములని గ్రహించి సహనము వహించవలెను." },
+        simple_5yo_metaphor: "Summer heat and monsoon rain both come and go—the sky itself never breaks.",
+        actionable_decree: "Label the feeling as 'temporary weather' and give yourself 10 quiet minutes before reacting.",
+        short_video_dialogue: "Every high and low passes like seasons. Gita 2.14 reminds you: endure calmly—you are the sky, not the storm."
+      },
+      {
+        id: "KQ_DEMO_05", category: "anger",
+        devotee_query_telugu: "ఎవరైనా నన్ను విమర్శించినప్పుడు కోపం వస్తోంది (Anger & criticism)",
+        root_cause_diagnosis: "Expecting praise creates instant anger when someone disagrees, clouding clear thinking.",
+        gita_source: { chapter: 2, verse: 63, sanskrit_sloka: "క్రోధాద్భవతి సమ్మోహః సమ్మోహాత్ స్మృతివిభ్రమః |\nస్మృతిభ్రంశాద్ బుద్ధినాశో బుద్ధినాశాత్ ప్రణశ్యతి ||", transcription_telugu: "క్రోధము వలన అవివేకము, దాని వలన బుద్ధినాశము కలుగును." },
+        simple_5yo_metaphor: "Anger is stirring mud in a clear glass of water—wait quietly and it settles by itself.",
+        actionable_decree: "Take three slow breaths and wait 60 seconds before replying to any frustrating message.",
+        short_video_dialogue: "One angry reply ruins weeks of work. Gita 2.63 warns: wait for the mud in the glass to settle."
+      },
+      {
+        id: "KQ_DEMO_06", category: "anger",
+        devotee_query_telugu: "నేను అంతా నా వల్లే జరిగిందని అహంకారంతో ఆలోచిస్తున్నాను (Ego & control)",
+        root_cause_diagnosis: "Ego mistakes itself for the sole doer, creating stress whenever life resists.",
+        gita_source: { chapter: 3, verse: 27, sanskrit_sloka: "ప్రకృతేః క్రియమాణాని గుణైః కర్మాణి సర్వశః |\nఅహంకారవిమూఢాత్మా కర్తాహమితి మన్యతే ||", transcription_telugu: "ప్రకృతి గుణముల చేతనే కార్యములు జరుగుచుండగా అహంకారి నేనే కర్తను అని భావించును." },
+        simple_5yo_metaphor: "A wave doesn't push the ocean—the ocean moves the wave.",
+        actionable_decree: "Thank one person or circumstance that helped today's progress.",
+        short_video_dialogue: "Feeling heavy pressure to control everything? Gita 3.27: you're the wave, not the entire ocean."
+      },
+      {
+        id: "KQ_DEMO_07", category: "fear",
+        devotee_query_telugu: "భవిష్యత్తు గురించి భయంగా, ఆత్మవిశ్వాసం తక్కువగా ఉంది (Fear & self-doubt)",
+        root_cause_diagnosis: "Treating your own mind as an enemy drains confidence before you even try.",
+        gita_source: { chapter: 6, verse: 5, sanskrit_sloka: "ఉద్ధరేదాత్మనాత్మానం నాత్మానమవసాదయేత్ |\nఆత్మైవ హ్యాత్మనో బంధురాత్మైవ రిపురాత్మనః ||", transcription_telugu: "మనుజుడు తనకు తానే మిత్రుడును, శత్రువును. తనను తానే ఉద్ధరించుకొనవలెను." },
+        simple_5yo_metaphor: "Your mind is your closest teammate—coach it kindly instead of scolding it.",
+        actionable_decree: "Replace one harsh self-thought today with one small, encouraging action.",
+        short_video_dialogue: "Your biggest ally or enemy lives inside you. Gita 6.5: lift yourself up today."
+      },
+      {
+        id: "KQ_DEMO_08", category: "fear",
+        devotee_query_telugu: "కష్టాల్లో నాకు తోడు ఎవరూ లేరని అనిపిస్తోంది (Loneliness & uncertainty)",
+        root_cause_diagnosis: "Feeling completely alone amplifies fear when results are uncertain.",
+        gita_source: { chapter: 9, verse: 22, sanskrit_sloka: "అనన్యాశ్చింతయంతో మాం యే జనాః పర్యుపాసతే |\nతేషాం నిత్యాభియుక్తానాం యోగక్షేమం వహామ్యహమ్ ||", transcription_telugu: "అనన్యచిత్తముతో నన్ను చింతించువారి యోగక్షేమములు నేనే వహింతును." },
+        simple_5yo_metaphor: "A child holding a parent's hand crosses the busy road without trembling.",
+        actionable_decree: "Do your honest part today, then mentally hand over tomorrow's worry for 5 quiet minutes.",
+        short_video_dialogue: "Feeling alone under pressure? Gita 9.22 promises: stay sincere, and you are carried."
+      },
+      {
+        id: "KQ_DEMO_09", category: "relationships",
+        devotee_query_telugu: "నాకు నచ్చని వ్యక్తులతో ఎలా ప్రవర్తించాలో తెలియట్లేదు (Difficult people)",
+        root_cause_diagnosis: "Reacting with hostility binds your peace to their behavior.",
+        gita_source: { chapter: 12, verse: 13, sanskrit_sloka: "అద్వేష్టా సర్వభూతానాం మైత్రః కరుణ ఏవ చ |\nనిర్మమో నిరహంకారః సమదుఃఖసుఖః క్షమీ ||", transcription_telugu: "ఏ ప్రాణి యెడలా ద్వేషము లేనివాడు, మైత్రీ కరుణా కలవాడు, క్షమాశీలుడు నాకు ప్రీతిపాత్రుడు." },
+        simple_5yo_metaphor: "A lotus stays clean in muddy water without fighting the mud.",
+        actionable_decree: "Keep clear boundaries calmly—no bitterness, no unnecessary arguments today.",
+        short_video_dialogue: "Dealing with difficult people? Gita 12.13: be kind, keep boundaries, drop the grudge."
+      },
+      {
+        id: "KQ_DEMO_10", category: "relationships",
+        devotee_query_telugu: "అందరినీ సమానంగా చూడలేకపోతున్నాను (Bias & judgment)",
+        root_cause_diagnosis: "Judging people by surface labels separates us from empathy and clarity.",
+        gita_source: { chapter: 5, verse: 18, sanskrit_sloka: "విద్యావినయసంపన్నే బ్రాహ్మణే గవి హస్తిని |\nశుని చైవ శ్వపాకే చ పండితాః సమదర్శినః ||", transcription_telugu: "సమస్త ప్రాణుల యందు పండితులు సమదృష్టి కలిగియుందురు." },
+        simple_5yo_metaphor: "Different cups hold the same sunlight inside.",
+        actionable_decree: "Listen to one person today with zero interruption or snap judgment.",
+        short_video_dialogue: "Gita 5.18: real wisdom sees equal dignity beneath every surface."
+      },
+      {
+        id: "KQ_DEMO_11", category: "devotion",
+        devotee_query_telugu: "నా చిన్న ప్రయత్నాలకు విలువ ఉందా? (Feeling small / offering work)",
+        root_cause_diagnosis: "Assuming only grand achievements count makes daily sincerity feel invisible.",
+        gita_source: { chapter: 9, verse: 26, sanskrit_sloka: "పత్రం పుష్పం ఫలం తోయం యో మే భక్త్యా ప్రయచ్ఛతి |\nతదహం భక్త్యుపహృతమశ్నామి ప్రయతాత్మనః ||", transcription_telugu: "భక్తితో సమర్పించిన పత్రమైనా, పుష్పమైనా, ఫలమైనా నేను ప్రీతితో స్వీకరింతును." },
+        simple_5yo_metaphor: "A small drop of water offered with love matters more than a showy bucket.",
+        actionable_decree: "Do one ordinary daily task with full care and honesty as your offering.",
+        short_video_dialogue: "Think your small effort doesn't count? Gita 9.26: even a single leaf offered sincerely matters."
+      },
+      {
+        id: "KQ_DEMO_12", category: "devotion",
+        devotee_query_telugu: "ప్రతి పనిలో ప్రశాంతత ఎలా పొందాలి? (Turning work into peace)",
+        root_cause_diagnosis: "Separating daily life from spiritual purpose makes routine feel draining.",
+        gita_source: { chapter: 9, verse: 27, sanskrit_sloka: "యత్కరోషి యదశ్నాసి యజ్జుహోషి దదాసి యత్ |\nయత్తపస్యసి కౌంతేయ తత్కురుష్వ మదర్పణమ్ ||", transcription_telugu: "నీవు చేసే ప్రతి పనిని, దానమును, తపస్సును నాకు సమర్పింపుము." },
+        simple_5yo_metaphor: "Sign every drawing you make today with love and let go.",
+        actionable_decree: "Before starting your main work block, pause 5 seconds and dedicate the effort cleanly.",
+        short_video_dialogue: "Turn everyday work into peace. Gita 9.27: whatever you do, do it sincerely and let it go."
       }
     ];
 
-    let kb = JSON.parse(localStorage.getItem("gita_kb_data") || "null") || STARTER_KB;
+    function inferCategory(item) {
+      if (item.category && CATEGORIES.some((c) => c.id === item.category)) return item.category;
+      const text = JSON.stringify(item).toLowerCase();
+      if (/anger|కోపం|క్రోధ|ego|అహంకార|critic|విమర్శ/.test(text)) return "anger";
+      if (/fear|భయ|doubt|సంశయ|confus|lone|ఒంటరి/.test(text)) return "fear";
+      if (/mind|మనసు|peace|శాంతి|focus|ఏకాగ్రత|stress|దుఃఖ/.test(text)) return "mind";
+      if (/friend|family|relation|ద్వేష|మిత్ర|వివాహ|బంధు/.test(text)) return "relationships";
+      if (/bhakti|భక్తి|devot|శరణ|temple|ప్రార్థన|పూజ/.test(text)) return "devotion";
+      return "work";
+    }
+
+    let kb = (JSON.parse(localStorage.getItem("gita_kb_data") || "null") || STARTER_KB).map((item) => ({
+      ...item,
+      category: inferCategory(item)
+    }));
+    let activeCategory = "all";
     let currentVoiceText = "";
 
     const el = (id) => document.getElementById(id);
-    const updateKbCount = () => {
-      el("kb-count").textContent = `Loaded: ${kb.length} entries (${kb === STARTER_KB ? "starter demo — import JSON for all 1,000" : "custom KB saved in browser"})`;
-    };
-    updateKbCount();
+    const ttsAudio = el("tts-audio");
 
-    function renderEntry(entry, label = "Matched from Knowledge Base") {
+    function updateKbCount() {
+      const custom = localStorage.getItem("gita_kb_data");
+      el("kb-count").textContent = `Loaded: ${kb.length} entries (${custom ? "custom KB saved in browser" : "12 categorized starter entries"})`;
+    }
+
+    function renderCategoryBar() {
+      const bar = el("cat-bar");
+      bar.innerHTML = "";
+      CATEGORIES.forEach((cat) => {
+        const count = cat.id === "all" ? kb.length : kb.filter((i) => i.category === cat.id).length;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "cat-btn";
+        btn.setAttribute("aria-pressed", String(activeCategory === cat.id));
+        btn.textContent = `${cat.label} (${count})`;
+        btn.addEventListener("click", () => {
+          activeCategory = cat.id;
+          renderCategoryBar();
+          renderBrowseGrid();
+        });
+        bar.appendChild(btn);
+      });
+    }
+
+    function renderBrowseGrid() {
+      const grid = el("browse-grid");
+      grid.innerHTML = "";
+      const filtered = activeCategory === "all" ? kb : kb.filter((i) => i.category === activeCategory);
+      const shown = filtered.slice(0, 12);
+      el("cat-summary").textContent = filtered.length > 12
+        ? `Showing 12 of ${filtered.length} entries`
+        : `${filtered.length} entries`;
+
+      shown.forEach((item) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "browse-item";
+        const ch = item.gita_source?.chapter ?? "";
+        const vs = item.gita_source?.verse ?? "";
+        btn.innerHTML = `<span class="browse-meta">Ch ${ch}.${vs} • ${item.category}</span><span class="browse-title">${item.devotee_query_telugu || item.root_cause_diagnosis || item.id}</span>`;
+        btn.addEventListener("click", () => {
+          renderEntry(item, `Selected from ${item.category} category`, false);
+          el("result-section").scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+        grid.appendChild(btn);
+      });
+    }
+
+    function renderEntry(entry, label = "Matched from Knowledge Base", allowAutoVoice = true) {
       const ch = entry.gita_source?.chapter ?? "";
       const vs = entry.gita_source?.verse ?? "";
-      el("source-meta").textContent = `${entry.id || "GITA"} • Bhagavad Gita Chapter ${ch}, Verse ${vs} • ${label}`;
+      const cat = entry.category || inferCategory(entry);
+      el("source-meta").textContent = `${entry.id || "GITA"} • Bhagavad Gita Ch ${ch}, Verse ${vs} • ${cat.toUpperCase()} • ${label}`;
       el("ans-sanskrit").textContent = entry.gita_source?.sanskrit_sloka || "";
       el("ans-meaning").textContent = entry.gita_source?.transcription_telugu || "";
       el("ans-root").textContent = entry.root_cause_diagnosis || "";
@@ -570,26 +699,19 @@
         entry.actionable_decree
       ].filter(Boolean).join(". ");
 
-      if (el("auto-voice").checked) {
+      if (allowAutoVoice && el("auto-voice").checked) {
         speakText(currentVoiceText);
       }
     }
 
-    function scoreMatch(query, item) {
-      const tokens = query.toLowerCase().split(/\s+/).filter((w) => w.length > 2);
-      const hay = JSON.stringify(item).toLowerCase();
-      return tokens.reduce((acc, t) => acc + (hay.includes(t) ? 1 : 0), 0);
-    }
-
     function findBestLocal(query) {
+      const tokens = query.toLowerCase().split(/\s+/).filter((w) => w.length > 2);
       let best = kb[0];
       let bestScore = -1;
       for (const item of kb) {
-        const s = scoreMatch(query, item);
-        if (s > bestScore) {
-          bestScore = s;
-          best = item;
-        }
+        const hay = JSON.stringify(item).toLowerCase();
+        const s = tokens.reduce((acc, t) => acc + (hay.includes(t) ? 1 : 0), 0);
+        if (s > bestScore) { bestScore = s; best = item; }
       }
       return best;
     }
@@ -599,7 +721,7 @@
       if (!apiKey) return null;
 
       const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`;
-      const prompt = `User problem: "${query}"\nReference KB entry: ${JSON.stringify(localMatch)}\nReturn ONLY valid JSON with keys: id, root_cause_diagnosis, gita_source (chapter, verse, sanskrit_sloka, transcription_telugu), simple_5yo_metaphor, actionable_decree, short_video_dialogue. Match the user's language (Telugu or English) for diagnosis, metaphor, decree, and script.`;
+      const prompt = `User problem: "${query}"\nReference KB entry: ${JSON.stringify(localMatch)}\nReturn ONLY valid JSON with keys: id, category (work/mind/anger/fear/relationships/devotion), root_cause_diagnosis, gita_source (chapter, verse, sanskrit_sloka, transcription_telugu), simple_5yo_metaphor, actionable_decree, short_video_dialogue. Match the user's language (Telugu or English) for diagnosis, metaphor, decree, and script.`;
 
       const res = await fetch(endpoint, {
         method: "POST",
@@ -624,57 +746,135 @@
       try {
         const aiResult = await askGeminiIfConfigured(query, localMatch);
         if (aiResult) {
-          renderEntry(aiResult, "Synthesized with Gemini API (free tier)");
+          renderEntry(aiResult, "Synthesized with Gemini API", true);
         } else {
-          renderEntry(localMatch, "Matched offline from local KB");
+          renderEntry(localMatch, "Matched offline from local KB", true);
         }
-      } catch (err) {
-        renderEntry(localMatch, "Offline fallback (API unavailable)");
+      } catch {
+        renderEntry(localMatch, "Offline fallback (API unavailable)", true);
       } finally {
         el("ask-btn").disabled = false;
       }
     }
 
-    function speakText(text) {
-      if (!("speechSynthesis" in window) || !text) return;
+    function pcmToWavBlob(base64Pcm, sampleRate = 24000) {
+      const binary = atob(base64Pcm);
+      const pcmBytes = new Uint8Array(binary.length);
+      for (let i = 0; i < binary.length; i++) pcmBytes[i] = binary.charCodeAt(i);
+
+      const buffer = new ArrayBuffer(44 + pcmBytes.length);
+      const view = new DataView(buffer);
+      const writeStr = (offset, str) => {
+        for (let i = 0; i < str.length; i++) view.setUint8(offset + i, str.charCodeAt(i));
+      };
+      writeStr(0, "RIFF");
+      view.setUint32(4, 36 + pcmBytes.length, true);
+      writeStr(8, "WAVE");
+      writeStr(12, "fmt ");
+      view.setUint32(16, 16, true);
+      view.setUint16(20, 1, true);
+      view.setUint16(22, 1, true);
+      view.setUint32(24, sampleRate, true);
+      view.setUint32(28, sampleRate * 2, true);
+      view.setUint16(32, 2, true);
+      view.setUint16(34, 16, true);
+      writeStr(36, "data");
+      view.setUint32(40, pcmBytes.length, true);
+      new Uint8Array(buffer, 44).set(pcmBytes);
+      return new Blob([buffer], { type: "audio/wav" });
+    }
+
+    function stopAllAudio() {
       window.speechSynthesis.cancel();
+      ttsAudio.pause();
+      ttsAudio.currentTime = 0;
+    }
+
+    function speakWithBrowserFallback(text) {
+      if (!("speechSynthesis" in window) || !text) return;
       const utter = new SpeechSynthesisUtterance(text);
       const lang = el("lang-select").value;
       utter.lang = lang;
-      utter.rate = parseFloat(el("rate-select").value) || 1;
+      utter.rate = parseFloat(el("rate-select").value) || 0.95;
+
       const voices = window.speechSynthesis.getVoices();
-      const match = voices.find((v) => v.lang.toLowerCase().startsWith(lang.slice(0, 2).toLowerCase()));
-      if (match) utter.voice = match;
-      utter.onstart = () => { el("status-text").textContent = "Speaking voiceover..."; };
+      const preferred =
+        voices.find((v) => /telugu|te-in/i.test(`${v.name} ${v.lang}`)) ||
+        voices.find((v) => /mohan|shruti|neerja|prabhat|rishi|heera|veena/i.test(v.name)) ||
+        voices.find((v) => /en-in/i.test(v.lang)) ||
+        voices.find((v) => v.lang.toLowerCase().startsWith("hi-in"));
+
+      if (preferred) utter.voice = preferred;
+      utter.onstart = () => {
+        el("status-text").textContent = preferred
+          ? `Speaking (${preferred.name})...`
+          : "Speaking (browser fallback — add Gemini API key for natural Telugu voice)";
+      };
       utter.onend = () => { el("status-text").textContent = "Finished speaking."; };
       window.speechSynthesis.speak(utter);
+    }
+
+    async function speakText(text) {
+      if (!text) return;
+      stopAllAudio();
+
+      const apiKey = (localStorage.getItem("gita_gemini_key") || "").trim();
+      if (!apiKey) {
+        speakWithBrowserFallback(text);
+        return;
+      }
+
+      const voiceName = el("voice-preset").value || "Charon";
+      const langLabel = el("lang-select").value === "te-IN" ? "Telugu" : "Indian English";
+      el("status-text").textContent = `Generating calm South Indian ${langLabel} voice...`;
+
+      try {
+        const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${encodeURIComponent(apiKey)}`;
+        const prompt = `Read the following Bhagavad Gita guidance aloud in a calm, warm, authentic South Indian ${langLabel} accent with natural pauses. Do not add extra words:\n\n${text}`;
+
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: {
+              responseModalities: ["AUDIO"],
+              speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName } } }
+            }
+          })
+        });
+        if (!res.ok) throw new Error(`TTS API returned ${res.status}`);
+        const data = await res.json();
+        const audioPart = data?.candidates?.[0]?.content?.parts?.[0]?.inlineData;
+        if (!audioPart?.data) throw new Error("No audio returned");
+
+        const wavBlob = pcmToWavBlob(audioPart.data, 24000);
+        ttsAudio.src = URL.createObjectURL(wavBlob);
+        ttsAudio.playbackRate = parseFloat(el("rate-select").value) || 1;
+        ttsAudio.onended = () => { el("status-text").textContent = "Finished speaking."; };
+        await ttsAudio.play();
+        el("status-text").textContent = `Speaking (${voiceName} • South Indian ${langLabel})`;
+      } catch (err) {
+        console.warn("Gemini TTS failed, falling back:", err);
+        speakWithBrowserFallback(text);
+      }
     }
 
     el("ask-form").addEventListener("submit", (e) => {
       e.preventDefault();
       handleAsk(el("problem-input").value);
     });
-
-    document.querySelectorAll(".chip").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        el("problem-input").value = btn.dataset.q;
-        handleAsk(btn.dataset.q);
-      });
-    });
-
     el("speak-btn").addEventListener("click", () => speakText(currentVoiceText));
     el("stop-btn").addEventListener("click", () => {
-      window.speechSynthesis.cancel();
+      stopAllAudio();
       el("status-text").textContent = "Voiceover stopped.";
     });
-
     el("copy-script-btn").addEventListener("click", async () => {
       await navigator.clipboard.writeText(el("ans-script").textContent);
       el("copy-script-btn").textContent = "Copied!";
       setTimeout(() => { el("copy-script-btn").textContent = "Copy Script"; }, 1800);
     });
 
-    // Voice Input (Speech Recognition)
     const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
     const micBtn = el("mic-btn");
     if (SpeechRec) {
@@ -703,7 +903,6 @@
       micBtn.textContent = "Mic N/A in browser";
     }
 
-    // Import JSON KB
     el("json-import").addEventListener("change", (e) => {
       const file = e.target.files?.[0];
       if (!file) return;
@@ -712,10 +911,12 @@
         try {
           const parsed = JSON.parse(reader.result);
           if (Array.isArray(parsed) && parsed.length > 0) {
-            kb = parsed;
+            kb = parsed.map((item) => ({ ...item, category: inferCategory(item) }));
             localStorage.setItem("gita_kb_data", JSON.stringify(kb));
             updateKbCount();
-            el("status-text").textContent = `Imported ${kb.length} entries successfully.`;
+            renderCategoryBar();
+            renderBrowseGrid();
+            el("status-text").textContent = `Imported ${kb.length} entries across categories.`;
           }
         } catch {
           el("status-text").textContent = "Invalid JSON file. Check formatting and retry.";
@@ -724,7 +925,6 @@
       reader.readAsText(file);
     });
 
-    // Settings Dialog
     const dialog = el("settings-dialog");
     el("open-settings").addEventListener("click", () => {
       el("api-key-input").value = localStorage.getItem("gita_gemini_key") || "";
@@ -735,8 +935,11 @@
       localStorage.setItem("gita_gemini_key", el("api-key-input").value.trim());
     });
 
-    // Initial render
-    renderEntry(STARTER_KB[0], "Starter example — ask your own problem above");
+    // Boot
+    updateKbCount();
+    renderCategoryBar();
+    renderBrowseGrid();
+    renderEntry(kb[0], "Starter example — pick a category or ask a problem", false);
   </script>
 </body>
 </html>
